@@ -1,0 +1,43 @@
+   Compiling latent_pde v0.1.0 (numerics)
+    Finished `release` profile [optimized] target(s) in 5.96s
+     Running unittests src/lib.rs (target/release/deps/latent_pde-7d666233dd0f444f)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/bin/fliplaw.rs (target/release/deps/fliplaw-3722a04a1855d855)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/bin/pre_check.rs (target/release/deps/pre_check-2ad730c8541a3b77)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/theory.rs (target/release/deps/theory-21819ed0a5ba4d56)
+
+running 11 tests
+test estimators_bits_csv_rng ... ok
+test certificates_and_exhaustive_radius ... ok
+test python_quantizers ... ok
+test binary_reduction_and_published_trajectory ... ok
+test python_map_loss_and_deployment ... ok
+test theorem_five_and_counterexample ... ok
+test restricted_sign_laws ... ok
+test theorem_six_and_counterexample ... ok
+test published_curvature_and_variance ... ok
+test adjoint_autograd_and_finite_differences ... ok
+test example_three_full_published_path ... ok
+
+test result: ok. 11 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.37s
+
+   Doc-tests latent_pde
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

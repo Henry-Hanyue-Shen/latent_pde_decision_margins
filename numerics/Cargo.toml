@@ -1,0 +1,11 @@
+[package]
+name = "latent_pde"
+version = "0.1.0"
+edition = "2021"
+description = "CPU float64 computations and checks for the PRE latent PDE Letter"
+
+[dependencies]
+
+[lints.rust]
+unsafe_code = "forbid"
+

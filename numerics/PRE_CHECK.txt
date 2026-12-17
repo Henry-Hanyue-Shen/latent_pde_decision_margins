@@ -1,0 +1,11 @@
+PASS grid/map/loss/deployment: 16 Python cases; max |Phi-Python|=1.110e-16, |loss-Python|=2.220e-16; boundary sum=28
+PASS discrete adjoint: 1074 coordinates; max |adjoint-autograd|=4.337e-17; central FD relative L2=9.935e-9; active initial/force/state clips=[116, 175, 23]
+PASS binary/deficit/Figure 1ab: 2499 figure sites/steps; reduction=9.992e-16, CSV=4.441e-16; u50=[0.660957088883,0.740057505715,0.820904048053], e50=[0.154124156758,0.081780127679,0.000072195149]; bounds=[0.149652032518,0.156325895098], u*=0.957504024077
+PASS Proposition 1 sign laws: 128 fields/depths; tied max coefficient error=9.095e-12, min c_p=9.618e-4; S2 verified (K=4,a-=0.6,b+=0.05,tau=10,nu=0.1); min binary margin velocity=3.400e-3
+PASS Example 3/Figure 2bc: g.d=0.001537449582431; variance 2.604166666667e-7->4.137227095334e-9; votes 25->0, float=49; first change t_hat=4.80; alpha20=-2.699180562586; CSV=1.128e-13, RK4 refinement=1.006e-11, identity slope=-4.163e-17
+PASS quantizers: 1978 Python scalar references, exact equality; max error=0.0e0; half-to-even, clipping, per-channel scale floor and zero range covered
+PASS certificates/exact radius: 119 original vectors, 2891 original-target pairs; all radii and transfer iff exact; 8928 certified shifted/rounded sites, 148 certified images
+PASS curvature/variance/Figures 1c,2a: 98 cosine probes: max |curvature-CSV|=2.949e-17, corrections=0.446219226%/4.916489864%; 61 variance points: CSV=3.331e-16, identity=4.759e-18; witness dV/dt=7.155175493381e-9, loss change=-1.753736123544e-7
+PASS Theorem 5 Monte Carlo: N=1000000; hypotheses A-C: changed=0.184979, formula=0.185000, z=0.054; SM counterexample=0.374553, exact=0.375000, invalid formula=0.250000 (z_exact=0.923)
+PASS Theorem 6 Monte Carlo: N=2000000; fixed density C=1, h=[0.4, 0.2, 0.1, 0.05, 0.025], f/h=[0.880150, 0.939582, 0.970325, 0.988850, 0.996700], max z=1.258; SM eps=0.8,h=0.1: measured=0.053875, exact h(1/2+eps/20)=0.054000, invalid h/2=0.050000, z=0.779
+PASS estimators/Corollary 7/CSV/RNG: rho(0)=37.5, E[D+|near]=1/300, first-order=0.125, q=2/3, latent=0.648416666667, observed=0.25; bits_saved(1,1/4)=2; CSV edge cases and SplitMix64 reference pass

@@ -1,0 +1,11 @@
+    Finished `release` profile [optimized] target(s) in 0.04s
+     Running `target/release/fliplaw tests/data/fliplaw_example.csv --bits 2`
+sites=4 near_ties=3 h=0.02 histogram_bin=0.001 bits=2
+near_fraction=7.500000000000e-1
+rho_zero=3.750000000000e1
+conditional_positive_D=3.333333333333e-3
+first_order_prediction=1.250000000000e-1
+q=6.666666666667e-1
+latent_prediction=6.484166666667e-1
+observed_changed=2.500000000000e-1
+crossing_D_gt_m=2.500000000000e-1

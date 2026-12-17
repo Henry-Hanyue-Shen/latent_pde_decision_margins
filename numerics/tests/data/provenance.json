@@ -1,0 +1,22 @@
+{
+  "python": "3.12.3",
+  "numpy": "1.26.4",
+  "torch": "2.12.1+cu130",
+  "device": "cpu",
+  "seed": 20261217,
+  "cases": 16,
+  "sha256": {
+    "reference/_pre_common.py": "65d5c396be89275ba38c71f78699827bdd84c5286a560e48c38f3f160d13396a",
+    "reference/eval_bits.py": "fabf9cfd305ef7774d74b9a2569f7a60c0846e67467dc1d7de796b767863c3fe",
+    "reference/fig_latent_physics.py": "d85872ae2a0723dd4edc7190611bdca082b5040069c1bb32ad3de00c3eb621a2",
+    "reference/fig_variance_rounding.py": "4683acb7a08f70425be11d6f6d05952ff75c881bcbc446da40c2da22284bb2d3",
+    "reference/grid_cap.py": "543fbae4fbb940a05e4087e973f9f253732479cc1df8f63f78a207745a3db32b",
+    "reference/ref_train_flow_noise.py": "3c9c38153133dcf75e72bfc798de68872f8aed63151be484c15dce5b4a1f4462",
+    "reference/waq_eval.py": "1bf5462b8a1956477a60dfc5ee5863484f92b76f7c9a7860b081e3ec5e8473c3",
+    "paper/Shen_PRE_letter.tex": "e94cb3d304b69feebd71c027fe7dbb531fe61d1f27a342c9703888fe7aa1d959",
+    "paper/Shen_PRE_letter_SM.tex": "6173ed1d975b0dcfdea5ba53915613db58f03be7f1da0b51ec8782be7ab75dbe",
+    "paper/letter_body.tex": "de00125f30a6accfc100ec064629058b17b266337bd03a6ae9adbb8bf3dc601f",
+    "paper/figs/fig_latent_physics_data.csv": "062940742e7149b94decc2ec76320ef938b719a798bfdf0fc145bbb7c45b04ef",
+    "paper/figs/fig_variance_rounding_data.csv": "41d54b2c7b00ec5abe0ce31dfac93a184e944328e32aac25d18f770a097e8624"
+  }
+}
