@@ -5,7 +5,7 @@ Hanyue Shen. *How training through an Allen–Cahn-type latent PDE reshapes an e
 - [`paper/`](paper/) — the Letter ([`Shen_PRE_letter.pdf`](paper/Shen_PRE_letter.pdf)) and its Supplemental Material with the complete proofs ([`Shen_PRE_letter_SM.pdf`](paper/Shen_PRE_letter_SM.pdf)).
 - [`numerics/`](numerics/) — Rust programs that reproduce the theoretical checks of the Letter.
 
-Released under the MIT License ([`LICENSE`](LICENSE)).
+The code in `numerics/` is released under the MIT License ([`LICENSE`](LICENSE)). The PDFs in `paper/` are the author's submitted manuscript and Supplemental Material. They are not covered by the MIT License, and all rights are reserved by the author.
 
 ## Quick start
 
